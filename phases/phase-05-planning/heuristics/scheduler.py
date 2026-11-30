@@ -1,11 +1,11 @@
 import csv
-import random
 from collections import defaultdict, deque
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 TASKS_FILE = BASE.parent / "project-decomposition" / "tasks.csv"
-CAPACITY = {"backend": 2, "frontend": 1, "qa_devops": 1}
+with (BASE.parent / "resources" / "resources.csv").open(encoding="utf-8") as f:
+    CAPACITY = {r["resource_type"]: int(r["capacity"]) for r in csv.DictReader(f)}
 
 with TASKS_FILE.open(encoding="utf-8") as f:
     rows = list(csv.DictReader(f))
@@ -35,6 +35,8 @@ while q:
         if indegree[y] == 0:
             q.append(y)
 
+assert len(topo) == len(tasks) == 22, "Invalid dependency graph"
+assert all(0 <= t[r] <= CAPACITY[r] for t in tasks.values() for r in CAPACITY)
 ES, EF = {}, {}
 for i in topo:
     ES[i] = max((EF[p] for p in tasks[i]["predecessors"]), default=0)
@@ -82,7 +84,7 @@ def order_for(name):
     return sorted(tasks, key=lambda i: (data[i], i), reverse=reverse)
 
 def schedule(order):
-    horizon = 500
+    horizon = sum(t["duration_days"] for t in tasks.values())
     usage = {r: [0] * horizon for r in CAPACITY}
     start, finish = {}, {}
     done = set()
@@ -113,27 +115,32 @@ def schedule(order):
                 usage[r][day] += tasks[tid][r]
         done.add(tid)
 
+    assert set(start) == set(finish) == set(tasks)
+    assert all(finish[i] - start[i] == tasks[i]["duration_days"] for i in tasks)
+    assert all(finish[p] <= start[i] for i in tasks for p in tasks[i]["predecessors"])
+    assert all(0 <= v <= CAPACITY[r] for r in CAPACITY for v in usage[r])
     return max(finish.values()), start, finish
 
 heuristics = ["SLK","FREE","LST","LFT","LSTLFT","GRPW","LPT","MIS","GRD","GRWC","GCRWC","ROT"]
-results = {}
+def write_csv(path, header, rows):
+    with path.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.writer(f, lineterminator="\n")
+        writer.writerow(header)
+        writer.writerows(rows)
 
-for h in heuristics:
-    results[h] = schedule(order_for(h))[0]
+def run():
+    results = []
+    schedules = []
+    for h in heuristics:
+        m, s, e = schedule(order_for(h))
+        results.append((h, m))
+        schedules.extend((h, i, s[i], e[i]) for i in tasks)
+    write_csv(BASE / "heuristic-results.csv", ["heuristic", "makespan_days"], results)
+    write_csv(BASE / "heuristic-schedules.csv", ["heuristic", "task", "start_day", "finish_day"], schedules)
+    print("Critical path:", critical_lb)
+    for row in results:
+        print(*row)
+    return results
 
-rng = random.Random(42)
-best_random = 10**9
-for _ in range(5000):
-    order = list(tasks)
-    rng.shuffle(order)
-    makespan, _, _ = schedule(order)
-    best_random = min(best_random, makespan)
-
-best_name = min(results, key=results.get)
-makespan, start, finish = schedule(order_for(best_name))
-
-print("critical-path lower bound:", critical_lb)
-for h in heuristics:
-    print(h, results[h])
-print("best random:", best_random)
-print("selected:", best_name, makespan)
+if __name__ == "__main__":
+    run()
