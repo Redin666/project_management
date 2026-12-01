@@ -1,0 +1,5 @@
+scenario,model,mean_weeks,median_weeks,p80_weeks,p90_weeks
+complete_weeks,throughput,4.31071,4,6,7
+complete_weeks,person_hours,4.84830,5,6,7
+include_partial_week,throughput,4.24845,4,5,6
+include_partial_week,person_hours,4.71903,4,6,7
