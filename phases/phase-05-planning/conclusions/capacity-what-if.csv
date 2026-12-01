@@ -1,0 +1,5 @@
+variant,label,backend,frontend,qa_devops,fte,best_makespan_days,delta_days,best_rules
+base,План P5-02,2,1,1,4,89,0,FREE;LST;LSTLFT
+backend+1,Третий Backend,3,1,1,5,79,-10,SLK;LST;LFT;LSTLFT
+frontend+1,Второй Frontend,2,2,1,5,89,0,FREE;LST;LSTLFT
+qa_devops+1,Второй QA/DevOps,2,1,2,5,89,0,FREE;LST;LSTLFT
