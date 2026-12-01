@@ -1,0 +1,12 @@
+metric,value
+history_weeks,7
+pearson_tasks_vs_hours,0.921
+zero_weeks_both_series,2
+plan_imputed_share_main,0.526
+mean_tasks_per_week,2.71429
+mean_hours_per_week,4.67857
+history_hours_per_closed_task,1.72368
+phase5_mean_hours_per_task,1.91667
+phase5_mode_hours_per_task,1.80000
+max_cdf_gap,0.16718
+max_cdf_gap_week,3
