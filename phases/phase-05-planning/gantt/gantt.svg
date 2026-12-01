@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1221" height="822" viewBox="0 0 1221 822" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+<rect width="1221" height="822" fill="#ffffff"/>
+<text x="16" y="26" font-size="17" font-weight="600" fill="#1d2433">Календарный план MVP — FREE, 89 рабочих дней, 23.11.2026–25.03.2027</text>
+<text x="16" y="46" fill="#5b6473">Календарь 8/40, без праздников. Ширина столбца = 1 рабочий день; вертикальные линии — понедельники.</text>
+<line x1="330" y1="62" x2="330" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="332" y="58" font-size="10" fill="#5b6473">23.11</text>
+<line x1="375" y1="62" x2="375" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="377" y="58" font-size="10" fill="#5b6473">30.11</text>
+<line x1="420" y1="62" x2="420" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="422" y="58" font-size="10" fill="#5b6473">07.12</text>
+<line x1="465" y1="62" x2="465" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="467" y="58" font-size="10" fill="#5b6473">14.12</text>
+<line x1="510" y1="62" x2="510" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="512" y="58" font-size="10" fill="#5b6473">21.12</text>
+<line x1="555" y1="62" x2="555" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="557" y="58" font-size="10" fill="#5b6473">28.12</text>
+<line x1="600" y1="62" x2="600" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="602" y="58" font-size="10" fill="#5b6473">04.01</text>
+<line x1="645" y1="62" x2="645" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="647" y="58" font-size="10" fill="#5b6473">11.01</text>
+<line x1="690" y1="62" x2="690" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="692" y="58" font-size="10" fill="#5b6473">18.01</text>
+<line x1="735" y1="62" x2="735" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="737" y="58" font-size="10" fill="#5b6473">25.01</text>
+<line x1="780" y1="62" x2="780" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="782" y="58" font-size="10" fill="#5b6473">01.02</text>
+<line x1="825" y1="62" x2="825" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="827" y="58" font-size="10" fill="#5b6473">08.02</text>
+<line x1="870" y1="62" x2="870" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="872" y="58" font-size="10" fill="#5b6473">15.02</text>
+<line x1="915" y1="62" x2="915" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="917" y="58" font-size="10" fill="#5b6473">22.02</text>
+<line x1="960" y1="62" x2="960" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="962" y="58" font-size="10" fill="#5b6473">01.03</text>
+<line x1="1005" y1="62" x2="1005" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="1007" y="58" font-size="10" fill="#5b6473">08.03</text>
+<line x1="1050" y1="62" x2="1050" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="1052" y="58" font-size="10" fill="#5b6473">15.03</text>
+<line x1="1095" y1="62" x2="1095" y2="752" stroke="#e3e7ee" stroke-width="1"/>
+<text x="1097" y="58" font-size="10" fill="#5b6473">22.03</text>
+<line x1="16" y1="70" x2="1205" y2="70" stroke="#c9cfd9"/>
+<text x="20" y="85" fill="#1d2433" font-weight="600">T01  Уточнение требований и границ MVP</text>
+<rect x="330" y="74" width="45" height="14" rx="3" fill="#3a9a5b" stroke="#c0262d" stroke-width="2.5"><title>T01 Уточнение требований и границ MVP: 23.11.2026–27.11.2026, 5 раб. дн.</title></rect>
+<text x="379" y="85" font-size="10" fill="#5b6473">23.11–27.11</text>
+<line x1="16" y1="92" x2="1205" y2="92" stroke="#c9cfd9"/>
+<rect x="16" y="92" width="1189" height="22" fill="#f6f8fb"/>
+<text x="20" y="107" fill="#1d2433" font-weight="600">T02  Архитектура приложения и модель данных</text>
+<rect x="375" y="96" width="54" height="14" rx="3" fill="#2f6db3" stroke="#c0262d" stroke-width="2.5"><title>T02 Архитектура приложения и модель данных: 30.11.2026–07.12.2026, 6 раб. дн.</title></rect>
+<text x="433" y="107" font-size="10" fill="#5b6473">30.11–07.12</text>
+<text x="20" y="129" fill="#1d2433">T03  Модель угроз и требования безопасности</text>
+<rect x="375" y="118" width="36" height="14" rx="3" fill="#2f6db3"><title>T03 Модель угроз и требования безопасности: 30.11.2026–03.12.2026, 4 раб. дн.</title></rect>
+<text x="415" y="129" font-size="10" fill="#5b6473">30.11–03.12</text>
+<rect x="16" y="136" width="1189" height="22" fill="#f6f8fb"/>
+<text x="20" y="151" fill="#1d2433">T04  UI/UX-прототип основных экранов</text>
+<rect x="375" y="140" width="45" height="14" rx="3" fill="#d9822b"><title>T04 UI/UX-прототип основных экранов: 30.11.2026–04.12.2026, 5 раб. дн.</title></rect>
+<text x="424" y="151" font-size="10" fill="#5b6473">30.11–04.12</text>
+<line x1="16" y1="158" x2="1205" y2="158" stroke="#c9cfd9"/>
+<text x="20" y="173" fill="#1d2433">T05  CI/CD и среды разработки/тестирования</text>
+<rect x="429" y="162" width="45" height="14" rx="3" fill="#3a9a5b"><title>T05 CI/CD и среды разработки/тестирования: 08.12.2026–14.12.2026, 5 раб. дн.</title></rect>
+<text x="478" y="173" font-size="10" fill="#5b6473">08.12–14.12</text>
+<line x1="16" y1="180" x2="1205" y2="180" stroke="#c9cfd9"/>
+<rect x="16" y="180" width="1189" height="22" fill="#f6f8fb"/>
+<text x="20" y="195" fill="#1d2433">T11  UI находок и статусов</text>
+<rect x="420" y="184" width="108" height="14" rx="3" fill="#d9822b"><title>T11 UI находок и статусов: 07.12.2026–22.12.2026, 12 раб. дн.</title></rect>
+<text x="532" y="195" font-size="10" fill="#5b6473">07.12–22.12</text>
+<text x="20" y="217" fill="#1d2433" font-weight="600">T10  Ядро находок и жизненный цикл уязвимос…</text>
+<rect x="429" y="206" width="108" height="14" rx="3" fill="#2f6db3" stroke="#c0262d" stroke-width="2.5"><title>T10 Ядро находок и жизненный цикл уязвимости: 08.12.2026–23.12.2026, 12 раб. дн.</title></rect>
+<text x="541" y="217" font-size="10" fill="#5b6473">08.12–23.12</text>
+<rect x="16" y="224" width="1189" height="22" fill="#f6f8fb"/>
+<text x="20" y="239" fill="#1d2433">T15  UI поиска и фильтрации</text>
+<rect x="528" y="228" width="72" height="14" rx="3" fill="#d9822b"><title>T15 UI поиска и фильтрации: 23.12.2026–01.01.2027, 8 раб. дн.</title></rect>
+<text x="604" y="239" font-size="10" fill="#5b6473">23.12–01.01</text>
+<text x="20" y="261" fill="#1d2433">T06  Аутентификация и RBAC</text>
+<rect x="537" y="250" width="90" height="14" rx="3" fill="#2f6db3"><title>T06 Аутентификация и RBAC: 24.12.2026–06.01.2027, 10 раб. дн.</title></rect>
+<text x="631" y="261" font-size="10" fill="#5b6473">24.12–06.01</text>
+<rect x="16" y="268" width="1189" height="22" fill="#f6f8fb"/>
+<text x="20" y="283" fill="#1d2433" font-weight="600">T14  Backend поиска и фильтрации</text>
+<rect x="537" y="272" width="72" height="14" rx="3" fill="#2f6db3" stroke="#c0262d" stroke-width="2.5"><title>T14 Backend поиска и фильтрации: 24.12.2026–04.01.2027, 8 раб. дн.</title></rect>
+<text x="613" y="283" font-size="10" fill="#5b6473">24.12–04.01</text>
+<text x="20" y="305" fill="#1d2433" font-weight="600">T12  Хранение и загрузка доказательств</text>
+<rect x="609" y="294" width="90" height="14" rx="3" fill="#2f6db3" stroke="#c0262d" stroke-width="2.5"><title>T12 Хранение и загрузка доказательств: 05.01.2027–18.01.2027, 10 раб. дн.</title></rect>
+<text x="703" y="305" font-size="10" fill="#5b6473">05.01–18.01</text>
+<rect x="16" y="312" width="1189" height="22" fill="#f6f8fb"/>
+<text x="20" y="327" fill="#1d2433">T07  Интерфейс управления пользователями и …</text>
+<rect x="627" y="316" width="72" height="14" rx="3" fill="#d9822b"><title>T07 Интерфейс управления пользователями и ролями: 07.01.2027–18.01.2027, 8 раб. дн.</title></rect>
+<text x="703" y="327" font-size="10" fill="#5b6473">07.01–18.01</text>
+<text x="20" y="349" fill="#1d2433">T13  Назначение ответственных</text>
+<rect x="627" y="338" width="54" height="14" rx="3" fill="#2f6db3"><title>T13 Назначение ответственных: 07.01.2027–14.01.2027, 6 раб. дн.</title></rect>
+<text x="685" y="349" font-size="10" fill="#5b6473">07.01–14.01</text>
+<rect x="16" y="356" width="1189" height="22" fill="#f6f8fb"/>
+<text x="20" y="371" fill="#1d2433">T08  Backend проектов тестирования</text>
+<rect x="681" y="360" width="72" height="14" rx="3" fill="#2f6db3"><title>T08 Backend проектов тестирования: 15.01.2027–26.01.2027, 8 раб. дн.</title></rect>
+<text x="757" y="371" font-size="10" fill="#5b6473">15.01–26.01</text>
+<text x="20" y="393" fill="#1d2433" font-weight="600">T16  Генерация отчёта</text>
+<rect x="699" y="382" width="135" height="14" rx="3" fill="#2f6db3" stroke="#c0262d" stroke-width="2.5"><title>T16 Генерация отчёта: 19.01.2027–08.02.2027, 15 раб. дн.</title></rect>
+<text x="838" y="393" font-size="10" fill="#5b6473">19.01–08.02</text>
+<rect x="16" y="400" width="1189" height="22" fill="#f6f8fb"/>
+<text x="20" y="415" fill="#1d2433">T17  UI формирования отчёта</text>
+<rect x="699" y="404" width="63" height="14" rx="3" fill="#d9822b"><title>T17 UI формирования отчёта: 19.01.2027–27.01.2027, 7 раб. дн.</title></rect>
+<text x="766" y="415" font-size="10" fill="#5b6473">19.01–27.01</text>
+<text x="20" y="437" fill="#1d2433">T09  Scope и управление активами</text>
+<rect x="753" y="426" width="72" height="14" rx="3" fill="#2f6db3"><title>T09 Scope и управление активами: 27.01.2027–05.02.2027, 8 раб. дн.</title></rect>
+<text x="829" y="437" font-size="10" fill="#5b6473">27.01–05.02</text>
+<line x1="16" y1="444" x2="1205" y2="444" stroke="#c9cfd9"/>
+<rect x="16" y="444" width="1189" height="22" fill="#f6f8fb"/>
+<text x="20" y="459" fill="#1d2433">T18  Аудит действий и security hardening</text>
+<rect x="834" y="448" width="72" height="14" rx="3" fill="#2f6db3"><title>T18 Аудит действий и security hardening: 09.02.2027–18.02.2027, 8 раб. дн.</title></rect>
+<text x="910" y="459" font-size="10" fill="#5b6473">09.02–18.02</text>
+<line x1="16" y1="466" x2="1205" y2="466" stroke="#c9cfd9"/>
+<text x="20" y="481" fill="#1d2433" font-weight="600">T19  Интеграционное и сценарное тестирование</text>
+<rect x="834" y="470" width="90" height="14" rx="3" fill="#3a9a5b" stroke="#c0262d" stroke-width="2.5"><title>T19 Интеграционное и сценарное тестирование: 09.02.2027–22.02.2027, 10 раб. дн.</title></rect>
+<text x="928" y="481" font-size="10" fill="#5b6473">09.02–22.02</text>
+<rect x="16" y="488" width="1189" height="22" fill="#f6f8fb"/>
+<text x="20" y="503" fill="#1d2433" font-weight="600">T20  Тестирование безопасности</text>
+<rect x="924" y="492" width="72" height="14" rx="3" fill="#3a9a5b" stroke="#c0262d" stroke-width="2.5"><title>T20 Тестирование безопасности: 23.02.2027–04.03.2027, 8 раб. дн.</title></rect>
+<text x="1000" y="503" font-size="10" fill="#5b6473">23.02–04.03</text>
+<line x1="16" y1="510" x2="1205" y2="510" stroke="#c9cfd9"/>
+<text x="20" y="525" fill="#1d2433" font-weight="600">T21  Исправления и стабилизация</text>
+<rect x="996" y="514" width="72" height="14" rx="3" fill="#7d58b3" stroke="#c0262d" stroke-width="2.5"><title>T21 Исправления и стабилизация: 05.03.2027–16.03.2027, 8 раб. дн.</title></rect>
+<text x="1072" y="525" font-size="10" fill="#5b6473">05.03–16.03</text>
+<line x1="16" y1="532" x2="1205" y2="532" stroke="#c9cfd9"/>
+<rect x="16" y="532" width="1189" height="22" fill="#f6f8fb"/>
+<text x="20" y="547" fill="#1d2433" font-weight="600">T22  Развёртывание документация и приёмка</text>
+<rect x="1068" y="536" width="63" height="14" rx="3" fill="#3a9a5b" stroke="#c0262d" stroke-width="2.5"><title>T22 Развёртывание документация и приёмка: 17.03.2027–25.03.2027, 7 раб. дн.</title></rect>
+<text x="1135" y="547" font-size="10" fill="#5b6473">17.03–25.03</text>
+<line x1="16" y1="554" x2="1205" y2="554" stroke="#c9cfd9"/>
+<text x="16" y="596" font-size="14" font-weight="600" fill="#1d2433">Загрузка ресурсов по дням (занято / мощность)</text>
+<text x="20" y="640" fill="#1d2433">Backend (мощность 2)</text>
+<rect x="330" y="618" width="801" height="36" fill="#f1f3f7"/>
+<rect x="375" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="384" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="393" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="402" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="411" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="420" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="429" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="438" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="447" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="456" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="465" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="474" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="483" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="492" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="501" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="510" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="519" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="528" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="537" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="546" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="555" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="564" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="573" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="582" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="591" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="600" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="609" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="618" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="627" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="636" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="645" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="654" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="663" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="672" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="681" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="690" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="699" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="708" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="717" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="726" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="735" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="744" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="753" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="762" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="771" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="780" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="789" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="798" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="807" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="816" y="618.0" width="8" height="36.0" fill="#2f6db3"/>
+<rect x="825" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="834" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="843" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="852" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="861" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="870" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="879" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="888" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="897" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="996" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="1005" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="1014" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="1023" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="1032" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="1041" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="1050" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<rect x="1059" y="636.0" width="8" height="18.0" fill="#2f6db3"/>
+<text x="1135" y="640" font-size="10" fill="#5b6473">65%</text>
+<text x="20" y="686" fill="#1d2433">Frontend (мощность 1)</text>
+<rect x="330" y="664" width="801" height="36" fill="#f1f3f7"/>
+<rect x="375" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="384" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="393" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="402" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="411" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="420" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="429" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="438" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="447" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="456" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="465" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="474" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="483" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="492" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="501" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="510" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="519" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="528" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="537" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="546" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="555" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="564" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="573" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="582" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="591" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="627" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="636" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="645" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="654" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="663" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="672" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="681" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="690" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="699" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="708" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="717" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="726" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="735" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="744" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="753" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="996" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="1005" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="1014" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="1023" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="1032" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="1041" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="1050" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<rect x="1059" y="664.0" width="8" height="36.0" fill="#d9822b"/>
+<text x="1135" y="686" font-size="10" fill="#5b6473">54%</text>
+<text x="20" y="732" fill="#1d2433">QA / DevOps / аналитика (мощность 1)</text>
+<rect x="330" y="710" width="801" height="36" fill="#f1f3f7"/>
+<rect x="330" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="339" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="348" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="357" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="366" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="429" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="438" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="447" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="456" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="465" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="834" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="843" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="852" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="861" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="870" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="879" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="888" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="897" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="906" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="915" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="924" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="933" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="942" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="951" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="960" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="969" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="978" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="987" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="1068" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="1077" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="1086" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="1095" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="1104" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="1113" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<rect x="1122" y="710.0" width="8" height="36.0" fill="#3a9a5b"/>
+<text x="1135" y="732" font-size="10" fill="#5b6473">39%</text>
+<rect x="16" y="786" width="14" height="12" rx="2" fill="#2f6db3"/>
+<text x="36" y="796" fill="#1d2433">Backend</text>
+<rect x="112" y="786" width="14" height="12" rx="2" fill="#d9822b"/>
+<text x="132" y="796" fill="#1d2433">Frontend</text>
+<rect x="216" y="786" width="14" height="12" rx="2" fill="#3a9a5b"/>
+<text x="236" y="796" fill="#1d2433">QA / DevOps</text>
+<rect x="344" y="786" width="14" height="12" rx="2" fill="#7d58b3"/>
+<text x="364" y="796" fill="#1d2433">Backend + Frontend (T21)</text>
+<rect x="576" y="786" width="14" height="12" rx="2" fill="#ffffff" stroke="#c0262d" stroke-width="2.5"/>
+<text x="596" y="796" fill="#1d2433">Критическая цепочка с учётом ресурсов</text>
+</svg>
